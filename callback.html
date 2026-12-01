@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Returning to VENDORA AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Returning to VENDORA AI…</h1>
+    <p><a id="continue" href="#">Continue</a></p>
+  </main>
+  <script>
+    // Test relay only: forwards TikTok's answer to the application running on this computer.
+    // The destination is fixed, so this page cannot redirect anywhere else.
+    var target = 'http://127.0.0.1:8080/api/v1/integrations/tiktok/callback' + window.location.search;
+    document.getElementById('continue').href = target;
+    window.location.replace(target);
+  </script>
+</body>
+</html>
